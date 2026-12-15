@@ -1,0 +1,9 @@
+{
+  "name": "Формулы",
+  "short_name": "Формулы",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14161c",
+  "theme_color": "#14161c",
+  "lang": "ru"
+}
